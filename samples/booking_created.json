@@ -1,0 +1,22 @@
+{
+  "event_type": "booking.created",
+  "booking_id": "bk_20261208_0001",
+  "customer": {
+    "first_name": "Marcus",
+    "last_name": "Reid",
+    "phone": "+14165551234",
+    "email": "marcus.reid@example.com"
+  },
+  "appointment": {
+    "service": "Skin Fade",
+    "barber": "Tony",
+    "start_time": "2026-12-12T14:30:00-05:00",
+    "duration_minutes": 45,
+    "price": 35.0
+  },
+  "preferences": {
+    "clipper_guard": "#1 on sides, scissors on top",
+    "style_notes": "Low taper, keep the length up front",
+    "beard_trim": true
+  }
+}
